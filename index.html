@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanWear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="quemsomos.html" class="quem-somos-header">Quem Somos</a>
+    <a href="pagina2.html" class="ver-mais-header">Ver Mais</a>
+    <img src="imagens/ChatGPT Image 24 de nov. de 2025, 14_31_35.png" alt="Urbanwear" class="logo">
+    <span class="page-indicator">Página 1 de 3</span>
+</header>
+
+<section class="hero-carousel" id="heroCarousel">
+    <div class="hero-slide active">
+    <a href="pagina2.html">
+        <img src="imagens/20251127191153241-854.webp" alt="Modelo com Boné">
+    </a>
+</div>
+
+<div class="hero-slide">
+    <a href="pagina3.html">
+        <img src="imagens/camisetasss.webp" alt="Modelo com Camisa">
+    </a>
+</div>
+
+</section>
+
+<section class="products-section">
+    <h2 class="section-title">Camisetas UrbanWear</h2>
+
+    <div class="product-grid">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+        <img src="imagens/camiseta preta2.webp">
+    </div>
+</section>
+
+<section class="lookbook">
+    <div class="lookbook-img big">
+        <img src="imagens/blusa preta 2.jpg" alt="Modelo usando UrbanWear">
+    </div>
+
+    <div class="lookbook-imgs-right">
+        <img src="imagens/blusa preta 3.jpg" alt="Estilo 1">
+        <img src="imagens/blusa gravata.jpg" alt="Estilo 2">
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <h3>UrbanWear</h3>
+        </div>
+        <div class="footer-address">
+            <h4>Endereço</h4>
+            <p>Rua Harmonia, 857 - Vila Madalena</p>
+            <p>- São Paulo/SP CEP: 05435-001</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        2025 Urbanwear. Trocas e devoluções - política de privacidade
+    </div>
+</footer>
+
+<script>
+    const carousel = document.getElementById('heroCarousel');
+    const slides = carousel.querySelectorAll('.hero-slide');
+    let currentSlide = 0;
+
+    function showSlide(i) {
+        slides.forEach((s, index) => {
+            s.classList.remove("active");
+            if (index === i) s.classList.add("active");
+        });
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    }
+
+    setInterval(nextSlide, 5000);
+</script>
+
+</body>
+</html>
